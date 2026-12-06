@@ -1,0 +1,5 @@
+eefd032178b83ffc21155055d786be887053a5f6c28f5d576b8029e78c913596  test_set_files.txt
+# 105 test images (Co-op B). Version 1.1, frozen 2026-12-06.
+# Version 1.0 (2026-11-30, 106 images, SHA-256 1b6e7fd901c3feb9bc3f1e4634a82d29367f71ffd1a2f28f96a62fe0e2e645aa)
+# contained one photo saved in two product folders (coopB/P9/IMG_2145.HEIC = coopB/P10/IMG_2145.HEIC).
+# The P9 copy was removed before any model was evaluated on the test set.

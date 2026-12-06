@@ -1,0 +1,11 @@
+# Colab already has numpy, pandas, matplotlib, opencv, scikit-learn, torch and transformers.
+numpy
+pandas
+matplotlib
+opencv-python
+scikit-learn
+pillow
+pillow-heif
+imagehash
+torch
+transformers>=4.40

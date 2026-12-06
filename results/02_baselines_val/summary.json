@@ -1,0 +1,149 @@
+{
+  "evaluated_on": "val",
+  "n_products": 15,
+  "n_train": 90,
+  "n_eval": 46,
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "seed": 0,
+  "results": [
+    {
+      "method": "B0-maj",
+      "top1": 0.0652,
+      "top1_ci": "[0.000, 0.152]",
+      "top5": 0.3261,
+      "macro_f1": 0.0082,
+      "macro_f1_ci": "[0.000, 0.018]",
+      "lookalike_acc": 0.0,
+      "lookalike_err_to_sibling": 0.0,
+      "notes": "most frequent product"
+    },
+    {
+      "method": "B0-hsv",
+      "top1": 0.3261,
+      "top1_ci": "[0.196, 0.457]",
+      "top5": 0.4783,
+      "macro_f1": 0.2031,
+      "macro_f1_ci": "[0.124, 0.259]",
+      "lookalike_acc": 0.5357,
+      "lookalike_err_to_sibling": 0.4615,
+      "notes": "HSV histogram, 1-NN, chi-square"
+    },
+    {
+      "method": "B1-CLIP-zs",
+      "top1": 0.5652,
+      "top1_ci": "[0.413, 0.696]",
+      "top5": 0.913,
+      "macro_f1": 0.471,
+      "macro_f1_ci": "[0.355, 0.516]",
+      "lookalike_acc": 0.6071,
+      "lookalike_err_to_sibling": 0.7273,
+      "notes": "3 prompt templates"
+    },
+    {
+      "method": "FS-CLIP-proto",
+      "top1": 1.0,
+      "top1_ci": "[1.000, 1.000]",
+      "top5": 1.0,
+      "macro_f1": 1.0,
+      "macro_f1_ci": "[0.867, 1.000]",
+      "lookalike_acc": 1.0,
+      "lookalike_err_to_sibling": 0.0,
+      "notes": "nearest prototype, 6-shot"
+    },
+    {
+      "method": "FS-CLIP-1NN",
+      "top1": 1.0,
+      "top1_ci": "[1.000, 1.000]",
+      "top5": 1.0,
+      "macro_f1": 1.0,
+      "macro_f1_ci": "[0.867, 1.000]",
+      "lookalike_acc": 1.0,
+      "lookalike_err_to_sibling": 0.0,
+      "notes": "nearest single photo, 6-shot"
+    },
+    {
+      "method": "FS-DINO-proto",
+      "top1": 0.9348,
+      "top1_ci": "[0.848, 1.000]",
+      "top5": 1.0,
+      "macro_f1": 0.9152,
+      "macro_f1_ci": "[0.774, 0.933]",
+      "lookalike_acc": 0.8929,
+      "lookalike_err_to_sibling": 1.0,
+      "notes": "nearest prototype, 6-shot"
+    },
+    {
+      "method": "FS-DINO-1NN",
+      "top1": 0.9783,
+      "top1_ci": "[0.935, 1.000]",
+      "top5": 1.0,
+      "macro_f1": 0.9793,
+      "macro_f1_ci": "[0.820, 1.000]",
+      "lookalike_acc": 0.9643,
+      "lookalike_err_to_sibling": 1.0,
+      "notes": "nearest single photo, 6-shot"
+    }
+  ],
+  "ablation_A1": [
+    {
+      "method": "FS-CLIP-proto",
+      "k": 1,
+      "repeats": 5,
+      "top1_mean": 0.9435,
+      "top1_std": 0.0295,
+      "macro_f1_mean": 0.9417,
+      "macro_f1_std": 0.0295
+    },
+    {
+      "method": "FS-CLIP-proto",
+      "k": 3,
+      "repeats": 5,
+      "top1_mean": 0.9913,
+      "top1_std": 0.0106,
+      "macro_f1_mean": 0.9917,
+      "macro_f1_std": 0.0102
+    },
+    {
+      "method": "FS-CLIP-proto",
+      "k": 6,
+      "repeats": 1,
+      "top1_mean": 1.0,
+      "top1_std": 0.0,
+      "macro_f1_mean": 1.0,
+      "macro_f1_std": 0.0
+    },
+    {
+      "method": "FS-DINO-proto",
+      "k": 1,
+      "repeats": 5,
+      "top1_mean": 0.8304,
+      "top1_std": 0.0693,
+      "macro_f1_mean": 0.8127,
+      "macro_f1_std": 0.092
+    },
+    {
+      "method": "FS-DINO-proto",
+      "k": 3,
+      "repeats": 5,
+      "top1_mean": 0.8696,
+      "top1_std": 0.0364,
+      "macro_f1_mean": 0.8601,
+      "macro_f1_std": 0.0402
+    },
+    {
+      "method": "FS-DINO-proto",
+      "k": 6,
+      "repeats": 1,
+      "top1_mean": 0.9348,
+      "top1_std": 0.0,
+      "macro_f1_mean": 0.9152,
+      "macro_f1_std": 0.0
+    }
+  ],
+  "best_few_shot": "FS-CLIP-proto",
+  "tau_for_95_precision": {
+    "tau": 0.8096,
+    "coverage": 0.9782608695652174
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "data_root": "/content/drive/MyDrive/CpE433_Data",
+  "images_found": 242,
+  "usable": 242,
+  "unreadable": 0,
+  "products": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P15"
+  ],
+  "counts": {
+    "train": 90,
+    "val": 46,
+    "test": 106
+  },
+  "possibly_blurry": 20,
+  "near_duplicate_pairs": 1,
+  "cross_split_duplicates": 0,
+  "devices": 3,
+  "test_sha256": "1b6e7fd901c3feb9bc3f1e4634a82d29367f71ffd1a2f28f96a62fe0e2e645aa",
+  "problems": [
+    "P08: test has 6 photos, plan is 7"
+  ]
+}
